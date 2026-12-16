@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutas Establecidas - Transporte EDAR S.A.</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 15px;
+            color: #1c1e21;
+        }
+        h1 {
+            font-size: 22px;
+            text-align: center;
+            margin-bottom: 5px;
+            color: #0d47a1;
+        }
+        p.subtitulo {
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+        .filtros-rapidos {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .btn-filtro {
+            flex: 1;
+            padding: 10px 5px;
+            border: 2px solid #0d47a1;
+            background: #ffffff;
+            color: #0d47a1;
+            font-weight: bold;
+            font-size: 13px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .btn-filtro.activo {
+            background: #0d47a1;
+            color: #ffffff;
+        }
+        #buscador {
+            width: 100%;
+            padding: 14px;
+            font-size: 16px;
+            border: 2px solid #0d47a1;
+            border-radius: 10px;
+            box-sizing: border-box;
+            margin-bottom: 18px;
+        }
+        .tarjeta-ruta {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-left: 6px solid #0d47a1;
+        }
+        /* Color verde para diferenciar Clientes / Cargas */
+        .tarjeta-ruta.cliente {
+            border-left-color: #2e7d32;
+        }
+        .etiqueta {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-bottom: 6px;
+            background-color: #e3f2fd;
+            color: #0d47a1;
+        }
+        .tarjeta-ruta.cliente .etiqueta {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+        }
+        .titulo-ruta {
+            font-size: 19px;
+            font-weight: bold;
+            margin: 0 0 6px 0;
+        }
+        .detalle-ruta {
+            font-size: 14px;
+            color: #444;
+            margin: 0 0 10px 0;
+        }
+        .alerta {
+            background-color: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffeeba;
+            padding: 8px 10px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+        .btn-mapa {
+            display: block;
+            width: 100%;
+            background-color: #1a73e8;
+            color: #ffffff;
+            text-align: center;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: bold;
+            padding: 14px 0;
+            border-radius: 8px;
+        }
+        .tarjeta-ruta.cliente .btn-mapa {
+            background-color: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🚛 Rutas Establecidas</h1>
+    <p class="subtitulo">Tocá el destino para abrir la traza oficial en Maps</p>
+
+    <div class="filtros-rapidos">
+        <button class="btn-filtro activo" onclick="filtrarCategoria('todas', this)">TODAS</button>
+        <button class="btn-filtro" onclick="filtrarCategoria('cd', this)">SALIDAS CD</button>
+        <button class="btn-filtro" onclick="filtrarCategoria('cliente', this)">CLIENTES / CARGA</button>
+    </div>
+
+    <input type="text" id="buscador" onkeyup="aplicarFiltros()" placeholder="🔍 Buscar por N° sucursal, ciudad o cliente...">
+
+    <div id="lista-rutas">
+
+        <!-- TUS 3 RUTAS ACTUALES DESDE CD -->
+        <div class="tarjeta-ruta cd">
+            <span class="etiqueta">Salida CD -> Sucursal</span>
+            <div class="titulo-ruta">CD - ROSARIO (SUC 165 / 96)</div>
+            <div class="detalle-ruta">RP4 -> Au. Ricchieri / Dellepiane -> Paseo del Bajo -> RN 9</div>
+            <div class="alerta">⚠ Ingreso a 165 por portón por Maestro Fuentealba 150.</div>
+            <a href="https://www.google.com/maps/d/edit?mid=1LtQi-geyKi9Oj0kAXMrpLNTVAj7voj0&usp=sharing" target="_blank" class="btn-mapa">🗺 ABRIR RUTA EN MAPS</a>
+        </div>
+
+        <div class="tarjeta-ruta cd">
+            <span class="etiqueta">Salida CD -> Sucursal</span>
+            <div class="titulo-ruta">CD - PARANÁ (SUC. 109 Directo)</div>
+            <div class="detalle-ruta">RN 9 -> AP01 Rosario-Santa Fe -> Túnel Subfluvial -> Circunvalación.</div>
+            <div class="alerta">⚠ Entrar por Av. Ejército. Prohibido Bv. Racedo / Monte Caseros.</div>
+            <a href="https://www.google.com/maps/d/edit?mid=12ttXBSY6ygserp0PMmRfUB8zoyMfmjc&usp=sharing" target="_blank" class="btn-mapa">🗺 ABRIR RUTA EN MAPS</a>
+        </div>
+
+        <div class="tarjeta-ruta cd">
+            <span class="etiqueta">Salida CD -> Sucursal</span>
+            <div class="titulo-ruta">CD - SANTA FE + PARANÁ (Combinado)</div>
+            <div class="detalle-ruta">1° Descarga Santa Fe -> Cruce Túnel -> 2° Descarga Paraná (109).</div>
+            <div class="alerta">⚠ Atención Red Tránsito Pesado en Paraná</div>
+            <a href="https://www.google.com/maps/d/edit?mid=1BkRZlDmabHq5gD84JzkWH8ySXSIoGog&usp=sharing" target="_blank" class="btn-mapa">🗺 ABRIR RUTA EN MAPS</a>
+        </div>
+
+        <!-- NUEVAS RUTAS CLIENTES (ILOLAY) -->
+        <div class="tarjeta-ruta cliente">
+            <span class="etiqueta">Carga Cliente (Planta)</span>
+            <div class="titulo-ruta">ILOLAY (Bella Italia) - Desde Rosario</div>
+            <div class="detalle-ruta">Circunvalación Rosario -> RN 34 -> Variante Rafaela -> RP 70 (Bella Italia).</div>
+            <div class="alerta">⚠ No cruzar por el centro de Rafaela; usar Variante RN 34.</div>
+            <a href="https://www.google.com/maps/d/edit?mid=1vVcFa51S5v-HkETpUIhQxq8DvO8h9l4&usp=sharing" target="_blank" class="btn-mapa">🗺 ABRIR RUTA EN MAPS</a>
+        </div>
+
+        <div class="tarjeta-ruta cliente">
+            <span class="etiqueta">Carga Cliente (Planta)</span>
+            <div class="titulo-ruta">ILOLAY (Bella Italia) - Desde Santa Fe / Paraná</div>
+            <div class="detalle-ruta">Túnel / Circunvalación SF -> Autovía RN 19 -> RN 34 -> RP 70 (Bella Italia).</div>
+            <div class="alerta">⚠ Planta sobre RP 70 Km 69 (Bella Italia).</div>
+            <a href="https://www.google.com/maps/d/edit?mid=1KmuYllPs0HHk28rUSnAVIPcnYx2Otyk&usp=sharing" target="_blank" class="btn-mapa">🗺 ABRIR RUTA EN MAPS</a>
+        </div>
+
+    </div>
+
+    <script>
+        let categoriaActual = 'todas';
+
+        function filtrarCategoria(cat, boton) {
+            categoriaActual = cat;
+            let botones = document.getElementsByClassName('btn-filtro');
+            for (let b of botones) b.classList.remove('activo');
+            boton.classList.add('activo');
+            aplicarFiltros();
+        }
+
+        function aplicarFiltros() {
+            let textoBuscado = document.getElementById('buscador').value.toLowerCase();
+            let tarjetas = document.getElementsByClassName('tarjeta-ruta');
+
+            for (let i = 0; i < tarjetas.length; i++) {
+                let cumpleCategoria = (categoriaActual === 'todas') || tarjetas[i].classList.contains(categoriaActual);
+                let cumpleTexto = tarjetas[i].innerText.toLowerCase().includes(textoBuscado);
+                tarjetas[i].style.display = (cumpleCategoria && cumpleTexto) ? "" : "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
