@@ -2,7 +2,7 @@
 
 Aplicación web estática diseñada para consultar y abrir de forma rápida los **corredores autorizados para tránsito pesado** directamente en Google Maps desde dispositivos móviles.
 
-🌐 **Sitio en producción:** https://netlify.app
+🌐 **Sitio en producción:** https://rutas-edar.netlify.app
 
 ---
 
