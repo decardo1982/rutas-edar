@@ -16,8 +16,12 @@ Aplicación web estática diseñada para consultar y abrir de forma rápida los 
 
 📂 Estructura del repositorio
 
-Mostrar el código
-Descargar diagrama en formato SVG
+├── index.html          # Estructura principal, estilos CSS y lógica de filtrado en JS
+├── logo-edar.png       # Logotipo completo utilizado en el encabezado de la web
+├── logo-planeta.jpg    # Imagen optimizada para vista previa al compartir en WhatsApp (Open Graph)
+├── logo.png            # Favicon e ícono de acceso directo para pantalla de inicio móvil
+└── README.md           # Documentación del proyecto
+
 
 🛠️ Cómo agregar o modificar una ruta
 
