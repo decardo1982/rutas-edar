@@ -46,6 +46,6 @@ El proyecto no requiere compilación ni dependencias externas. Para sumar un nue
 
 Para que los choferes lo utilicen como una aplicación nativa:
 
-1. Abrir `https://netlify.app` desde el navegador del teléfono.
+1. Abrir `https://rutas-edar.netlify.app` desde el navegador del teléfono.
 2. Tocar el menú del navegador (**⋮** en Chrome / **Compartir** en Safari).
 3. Seleccionar **"Añadir a pantalla de inicio"**.
