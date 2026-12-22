@@ -4,26 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rutas Autorizadas - Transporte EDAR S.A.</title>
-	<link rel="icon" type="image/png" href="logo.png">
-      <!-- Vista previa para WhatsApp / Redes -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Vista previa para WhatsApp / Redes -->
     <meta property="og:title" content="Rutas Establecidas - Transporte EDAR S.A.">
     <meta property="og:description" content="Corredores autorizados para tránsito pesado">
     <meta property="og:image" content="https://rutas-edar.netlify.app/logo-planeta.jpg">
     <meta property="og:image:type" content="image/jpeg">
-	<meta property="og:image:width" content="300">
-	<meta property="og:image:height" content="300">
+    <meta property="og:image:width" content="300">
+    <meta property="og:image:height" content="300">
     <meta property="og:url" content="https://rutas-edar.netlify.app/">
     <meta property="og:type" content="website">
 
-
     <link rel="apple-touch-icon" href="logo.png">
     <style>
-	
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
             background-color: #f0f2f5;
-            margin: 0 auto;       /* <-- Centra la página en PC */
-            max-width: 600px;     /* <-- Limita el ancho máximo en monitores grandes */
+            margin: 0 auto;       /* Centra la página en PC */
+            max-width: 600px;     /* Limita el ancho máximo en monitores grandes */
             padding: 15px;
             color: #1c1e21;
         }
@@ -69,17 +68,15 @@
             box-sizing: border-box;
             margin-bottom: 18px;
         }
-
-		.tarjeta-ruta {
+        .tarjeta-ruta {
             background: #ffffff;
             border-radius: 12px;
             padding: 16px;
             margin-bottom: 15px;
             box-shadow: 0 3px 8px rgba(0,0,0,0.08);
-            border: 1px solid #e1e4e8; /* Borde casi invisible para definir la tarjeta */
-            border-left: 6px solid #0d47a1; /* Mantiene el acento azul a la izquierda */
+            border: 1px solid #e1e4e8;
+            border-left: 6px solid #0d47a1;
         }
-
         .tarjeta-ruta.cliente {
             border-left-color: #2e7d32;
         }
@@ -133,12 +130,22 @@
         .tarjeta-ruta.cliente .btn-mapa {
             background-color: #2e7d32;
         }
+        #sin-resultados {
+            display: none;
+            text-align: center;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            color: #555;
+            font-size: 15px;
+            border: 1px dashed #bdbdbd;
+            margin-top: 10px;
+        }
     </style>
 </head>
 <body>
 
-    
-	<div style="text-align: center; margin-bottom: 8px;">
+    <div style="text-align: center; margin-bottom: 8px;">
         <img src="logo-edar.png" alt="Transporte EDAR S.A." style="max-width: 240px; height: auto; mix-blend-mode: multiply;">
     </div>
     <h1>Rutas Establecidas</h1>
@@ -156,52 +163,52 @@
 
         <!-- RUTAS A LA COSTA -->
 
-		<div class="tarjeta-ruta cd">
+        <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Costa</span>
             <div class="titulo-ruta">CD - COSTA / MAR DEL TUYÚ<br>Sucursal 204</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP36 -> RP11</div>
-            <div class="alerta">⚠ Atención la circulación por RP11</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1kBJLTIhNB4lG_KAaaUm0u6_pgiMKa6Y&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <div class="alerta">⚠ Atención a la circulación por RP11</div>
+            <a href="https://www.google.com/maps/d/viewer?mid=1kBJLTIhNB4lG_KAaaUm0u6_pgiMKa6Y" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
-		<div class="tarjeta-ruta cd">
+        <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Costa</span>
             <div class="titulo-ruta">CD - COSTA / MAR DE AJÓ<br>Sucursal 49</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP36 -> RP11</div>
-            <div class="alerta">⚠ Atención la circulación por RP11</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1UyhBssxOgbMrcZHtW1kE3fjwg4G6MW0&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <div class="alerta">⚠ Atención a la circulación por RP11</div>
+            <a href="https://www.google.com/maps/d/viewer?mid=1UyhBssxOgbMrcZHtW1kE3fjwg4G6MW0" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
-		<div class="tarjeta-ruta cd">
+        <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Costa</span>
-            <div class="titulo-ruta">CD - COSTA / CARILO<br>Sucursal 178</div>
+            <div class="titulo-ruta">CD - COSTA / CARILÓ<br>Sucursal 178</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP36 -> RP11 -> RP56 -> RP74</div>
-            <div class="alerta">⚠ Atención la circulación por RP11</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1d_vcsjLL_H2bdN6Cbo0gZSR-dgU26Ok&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <div class="alerta">⚠ Atención a la circulación por RP11</div>
+            <a href="https://www.google.com/maps/d/viewer?mid=1d_vcsjLL_H2bdN6Cbo0gZSR-dgU26Ok" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
-		<div class="tarjeta-ruta cd">
+        <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Costa</span>
             <div class="titulo-ruta">CD - COSTA / MAR DEL PLATA<br>Sucursal 238</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP 2</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/edit?mid=16kRVgS5CvEVMZ2JaiNXnpn0IUtlkntQ&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=16kRVgS5CvEVMZ2JaiNXnpn0IUtlkntQ" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
- 		<div class="tarjeta-ruta cd">
+        <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Costa</span>
             <div class="titulo-ruta">CD - COSTA / MAR DEL PLATA<br>Sucursal 242</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP 2</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1QGiDJU2LCpDixx_Y5n0jmiBaAo4Ye6c&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1QGiDJU2LCpDixx_Y5n0jmiBaAo4Ye6c" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
-		<div class="tarjeta-ruta cd">
+        <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Costa</span>
             <div class="titulo-ruta">CD - COSTA / TODAS<br>Sucursales 204/49/178/242/238</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP36 -> RP11</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1GbqQpDq68j-YN6bgVlOaYOzKpIOT-Zg&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1GbqQpDq68j-YN6bgVlOaYOzKpIOT-Zg" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
 
@@ -211,28 +218,27 @@
             <span class="etiqueta">Salida CD -> Rosario</span>
             <div class="titulo-ruta">CD - ROSARIO<br>Sucursales 165/96</div>
             <div class="detalle-ruta">RP4 -> Au. Ricchieri / Dellepiane -> Paseo del Bajo -> RN 9</div>
-            <div class="alerta">⚠ Ingreso a 165 por portón por Maestro Fuentealba 150</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1LtQi-geyKi9Oj0kAXMrpLNTVAj7voj0&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <div class="alerta">⚠ Ingreso a 165 por portón de Maestro Fuentealba 150</div>
+            <a href="https://www.google.com/maps/d/viewer?mid=1LtQi-geyKi9Oj0kAXMrpLNTVAj7voj0" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
 
         <!-- RUTAS A LITORAL -->
 
-
-		<div class="tarjeta-ruta cd">
+        <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Litoral</span>
             <div class="titulo-ruta">CD - LITORAL / SANTA FE<br>Sucursal 179 Directo</div>
             <div class="detalle-ruta">RP4 -> Au. Ricchieri / Dellepiane -> Paseo del Bajo -> RN 9 -> Circunvalación Rosario -> Au. Rosario / Santa Fe</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1g-1i-QztMWvjjoCSXZ_jnwjoYItVjHA&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1g-1i-QztMWvjjoCSXZ_jnwjoYItVjHA" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
-		
+
         <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Litoral</span>
             <div class="titulo-ruta">CD - LITORAL / PARANÁ<br>Sucursal 109 Directo</div>
             <div class="detalle-ruta">RN 9 -> AP01 Rosario-Santa Fe -> Túnel Subfluvial -> Circunvalación</div>
             <div class="alerta">⚠ Atención Red Tránsito Pesado en Paraná</div>
-            <a href="https://www.google.com/maps/d/edit?mid=12ttXBSY6ygserp0PMmRfUB8zoyMfmjc&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=12ttXBSY6ygserp0PMmRfUB8zoyMfmjc" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
         <div class="tarjeta-ruta cd">
@@ -240,73 +246,80 @@
             <div class="titulo-ruta">CD - LITORAL / SANTA FE + PARANÁ<br>Sucursales 179/109</div>
             <div class="detalle-ruta">1° Descarga Santa Fe -> Cruce Túnel -> 2° Descarga Paraná (109)</div>
             <div class="alerta">⚠ Atención Red Tránsito Pesado en Paraná</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1BkRZlDmabHq5gD84JzkWH8ySXSIoGog&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1BkRZlDmabHq5gD84JzkWH8ySXSIoGog" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
+
         <!-- RUTAS A MENDOZA -->
-	<div class="tarjeta-ruta cd">
+
+        <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Mendoza</span>
             <div class="titulo-ruta">CD - MENDOZA<br>Sucursal 209</div>
             <div class="detalle-ruta">RP4 -> Au. Ricchieri / Dellepiane -> Au. Perito Moreno -> RN7</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1SdX5ezTaoX6JjXfgtH10mgM6XgSyaCM&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1SdX5ezTaoX6JjXfgtH10mgM6XgSyaCM" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
-	  <!-- RUTAS A NEUQUEN -->
-	<div class="tarjeta-ruta cd">
+
+        <!-- RUTAS A NEUQUÉN -->
+
+        <div class="tarjeta-ruta cd">
             <span class="etiqueta">Salida CD -> Neuquén</span>
-            <div class="titulo-ruta">CD - NEUQUEN<br>Sucursal 185</div>
+            <div class="titulo-ruta">CD - NEUQUÉN<br>Sucursal 185</div>
             <div class="detalle-ruta">RP4 -> Av. Fair -> RN205 -> RN3</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1vaGcsLwdvBdiPR8ZlHwB3brJjA_NNkA&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1vaGcsLwdvBdiPR8ZlHwB3brJjA_NNkA" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
 
-		
-		
-		
-		
-        <!-- NUEVAS RUTAS CLIENTES (ILOLAY) -->
-	
+        <!-- RUTAS CLIENTES / CARGA -->
+
         <div class="tarjeta-ruta cliente">
             <span class="etiqueta">Carga Cliente</span>
             <div class="titulo-ruta">ILOLAY<br>Rutas hacia Planta Bella Italia</div>
             <div class="detalle-ruta">Indicaciones para llegar desde Rosario / Santa Fe / Paraná</div>
             <div class="alerta">⚠ En caso de pernoctar, hacerlo en rotonda de Nuevo Torino</div>
-            <a href="https://www.google.com/maps/d/edit?mid=1vVcFa51S5v-HkETpUIhQxq8DvO8h9l4&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1vVcFa51S5v-HkETpUIhQxq8DvO8h9l4" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
-
 
         <div class="tarjeta-ruta cliente">
             <span class="etiqueta">Carga Cliente</span>
             <div class="titulo-ruta">MC CAIN<br>Rutas desde Balcarce a Buenos Aires</div>
-            <div class="detalle-ruta">Destinos incluidos: <b>Transportes EDAR</b> | <b>Bajo Cero (Ituzaingó)</b> | <b>AxionLog Malvinas</b> | <b>AxionLog Garín</b> | <b>Latina Loma Hermosa</b></div>
-            <div class="alerta">⚠ <b>Si vas a AxionLog Malvinas con Cliente:</b> Pasar antes por Bromatología Malvinas<br></div>
-            <a href="https://www.google.com/maps/d/edit?mid=1WLH_8Hv5tzRygGww1e_hmGJ3KmyxRzw&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <div class="detalle-ruta">Destinos incluidos: <b>Transportes EDAR</b> | <b>Bajo Cero (Ituzaingó)</b> | <b>AxionLog Malvinas</b> | <b>AxionLog Garín</b> | <b>Latina</b> | <b>Cold Foods (Loma Hermosa)</b> | <b>Logística Marplatense</b></div>
+            <div class="alerta">⚠ <b>Si vas a AxionLog Malvinas con Cliente:</b> Pasar antes por Bromatología Malvinas</div>
+            <a href="https://www.google.com/maps/d/viewer?mid=1WLH_8Hv5tzRygGww1e_hmGJ3KmyxRzw" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
-		 <div class="tarjeta-ruta cliente">
+        <div class="tarjeta-ruta cliente">
             <span class="etiqueta">Carga Cliente</span>
             <div class="titulo-ruta">SERVISTAR BAHÍA BLANCA<br>Rutas desde Bahía Blanca a MDP / Balcarce</div>
             <div class="detalle-ruta">Destinos incluidos: <b>McCain Balcarce</b> | <b>Mar del Plata</b></div>
             <div class="alerta">⚠ <b>Recordar probar el equipo de frío</b></div>
-            <a href="https://www.google.com/maps/d/edit?mid=12m8jr5Dwox3ARNuC7QUoLrp7g7PgiM4&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=12m8jr5Dwox3ARNuC7QUoLrp7g7PgiM4" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
-		
         <div class="tarjeta-ruta cliente">
             <span class="etiqueta">Carga Cliente</span>
             <div class="titulo-ruta">FAMABA<br>Rutas desde Rosario a González Catán</div>
             <div class="detalle-ruta">RN9 -> Paseo del Bajo -> Au. 25 de Mayo -> Au. Dellepiane -> Au. Ricchieri -> RN205 -> Au. Pte. Perón -> RN3</div>
             <div class="alerta">⚠ NO HAY PARADAS AUTORIZADAS ⚠</div>
-            <a href="https://www.google.com/maps/d/edit?mid=11Sny7TEUF95GvyreIHm5M4NkNd70vwY&usp=sharing" target="_blank" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=11Sny7TEUF95GvyreIHm5M4NkNd70vwY" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
         </div>
 
+        <div id="sin-resultados">No hay rutas para ese filtro o búsqueda.</div>
 
     </div>
 
     <script>
         let categoriaActual = 'todas';
+
+        function normalizarTexto(texto) {
+            return texto
+                .toLowerCase()
+                .normalize('NFD')
+                .replace(/[̀-ͯ]/g, '')
+                .trim();
+        }
 
         function filtrarCategoria(cat, boton) {
             categoriaActual = cat;
@@ -317,14 +330,20 @@
         }
 
         function aplicarFiltros() {
-            let textoBuscado = document.getElementById('buscador').value.toLowerCase();
+            let textoBuscado = normalizarTexto(document.getElementById('buscador').value);
             let tarjetas = document.getElementsByClassName('tarjeta-ruta');
+            let visibles = 0;
 
             for (let i = 0; i < tarjetas.length; i++) {
                 let cumpleCategoria = (categoriaActual === 'todas') || tarjetas[i].classList.contains(categoriaActual);
-                let cumpleTexto = tarjetas[i].innerText.toLowerCase().includes(textoBuscado);
-                tarjetas[i].style.display = (cumpleCategoria && cumpleTexto) ? "" : "none";
+                let textoTarjeta = normalizarTexto(tarjetas[i].innerText);
+                let cumpleTexto = textoTarjeta.includes(textoBuscado);
+                let mostrar = cumpleCategoria && cumpleTexto;
+                tarjetas[i].style.display = mostrar ? "" : "none";
+                if (mostrar) visibles++;
             }
+
+            document.getElementById('sin-resultados').style.display = (visibles === 0) ? "block" : "none";
         }
     </script>
 
