@@ -116,7 +116,10 @@
             margin-bottom: 12px;
         }
         .btn-mapa {
-            display: block;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
             width: 100%;
             background-color: #1a73e8;
             color: #ffffff;
@@ -124,8 +127,15 @@
             text-decoration: none;
             font-size: 17px;
             font-weight: bold;
-            padding: 14px 0;
+            padding: 14px 10px;
             border-radius: 8px;
+            box-sizing: border-box;
+        }
+        .btn-mapa svg {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            fill: currentColor;
         }
         .tarjeta-ruta.cliente .btn-mapa {
             background-color: #2e7d32;
@@ -168,7 +178,7 @@
             <div class="titulo-ruta">CD - COSTA / MAR DEL TUYÚ<br>Sucursal 204</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP36 -> RP11</div>
             <div class="alerta">⚠ Atención a la circulación por RP11</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1kBJLTIhNB4lG_KAaaUm0u6_pgiMKa6Y" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1kBJLTIhNB4lG_KAaaUm0u6_pgiMKa6Y" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cd">
@@ -176,7 +186,7 @@
             <div class="titulo-ruta">CD - COSTA / MAR DE AJÓ<br>Sucursal 49</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP36 -> RP11</div>
             <div class="alerta">⚠ Atención a la circulación por RP11</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1UyhBssxOgbMrcZHtW1kE3fjwg4G6MW0" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1UyhBssxOgbMrcZHtW1kE3fjwg4G6MW0" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cd">
@@ -184,7 +194,7 @@
             <div class="titulo-ruta">CD - COSTA / CARILÓ<br>Sucursal 178</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP36 -> RP11 -> RP56 -> RP74</div>
             <div class="alerta">⚠ Atención a la circulación por RP11</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1d_vcsjLL_H2bdN6Cbo0gZSR-dgU26Ok" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1d_vcsjLL_H2bdN6Cbo0gZSR-dgU26Ok" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cd">
@@ -192,7 +202,7 @@
             <div class="titulo-ruta">CD - COSTA / MAR DEL PLATA<br>Sucursal 238</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP 2</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=16kRVgS5CvEVMZ2JaiNXnpn0IUtlkntQ" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=16kRVgS5CvEVMZ2JaiNXnpn0IUtlkntQ" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cd">
@@ -200,7 +210,7 @@
             <div class="titulo-ruta">CD - COSTA / MAR DEL PLATA<br>Sucursal 242</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP 2</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1QGiDJU2LCpDixx_Y5n0jmiBaAo4Ye6c" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1QGiDJU2LCpDixx_Y5n0jmiBaAo4Ye6c" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cd">
@@ -208,7 +218,7 @@
             <div class="titulo-ruta">CD - COSTA / TODAS<br>Sucursales 204/49/178/242/238</div>
             <div class="detalle-ruta">Av. Fair -> RP58 -> RP6 -> RP215 -> RP36 -> RP11</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1GbqQpDq68j-YN6bgVlOaYOzKpIOT-Zg" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1GbqQpDq68j-YN6bgVlOaYOzKpIOT-Zg" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
 
@@ -219,7 +229,7 @@
             <div class="titulo-ruta">CD - ROSARIO<br>Sucursales 165/96</div>
             <div class="detalle-ruta">RP4 -> Au. Ricchieri / Dellepiane -> Paseo del Bajo -> RN 9</div>
             <div class="alerta">⚠ Ingreso a 165 por portón de Maestro Fuentealba 150</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1LtQi-geyKi9Oj0kAXMrpLNTVAj7voj0" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1LtQi-geyKi9Oj0kAXMrpLNTVAj7voj0" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
 
@@ -230,7 +240,7 @@
             <div class="titulo-ruta">CD - LITORAL / SANTA FE<br>Sucursal 179 Directo</div>
             <div class="detalle-ruta">RP4 -> Au. Ricchieri / Dellepiane -> Paseo del Bajo -> RN 9 -> Circunvalación Rosario -> Au. Rosario / Santa Fe</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1g-1i-QztMWvjjoCSXZ_jnwjoYItVjHA" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1g-1i-QztMWvjjoCSXZ_jnwjoYItVjHA" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cd">
@@ -238,7 +248,7 @@
             <div class="titulo-ruta">CD - LITORAL / PARANÁ<br>Sucursal 109 Directo</div>
             <div class="detalle-ruta">RN 9 -> AP01 Rosario-Santa Fe -> Túnel Subfluvial -> Circunvalación</div>
             <div class="alerta">⚠ Atención Red Tránsito Pesado en Paraná</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=12ttXBSY6ygserp0PMmRfUB8zoyMfmjc" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=12ttXBSY6ygserp0PMmRfUB8zoyMfmjc" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cd">
@@ -246,7 +256,7 @@
             <div class="titulo-ruta">CD - LITORAL / SANTA FE + PARANÁ<br>Sucursales 179/109</div>
             <div class="detalle-ruta">1° Descarga Santa Fe -> Cruce Túnel -> 2° Descarga Paraná (109)</div>
             <div class="alerta">⚠ Atención Red Tránsito Pesado en Paraná</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1BkRZlDmabHq5gD84JzkWH8ySXSIoGog" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1BkRZlDmabHq5gD84JzkWH8ySXSIoGog" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
 
@@ -257,7 +267,7 @@
             <div class="titulo-ruta">CD - MENDOZA<br>Sucursal 209</div>
             <div class="detalle-ruta">RP4 -> Au. Ricchieri / Dellepiane -> Au. Perito Moreno -> RN7</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1SdX5ezTaoX6JjXfgtH10mgM6XgSyaCM" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1SdX5ezTaoX6JjXfgtH10mgM6XgSyaCM" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
 
@@ -268,7 +278,7 @@
             <div class="titulo-ruta">CD - NEUQUÉN<br>Sucursal 185</div>
             <div class="detalle-ruta">RP4 -> Av. Fair -> RN205 -> RN3</div>
             <div class="alerta">⚠ Atención a las paradas autorizadas</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1vaGcsLwdvBdiPR8ZlHwB3brJjA_NNkA" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1vaGcsLwdvBdiPR8ZlHwB3brJjA_NNkA" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
 
@@ -279,15 +289,15 @@
             <div class="titulo-ruta">ILOLAY<br>Rutas hacia Planta Bella Italia</div>
             <div class="detalle-ruta">Indicaciones para llegar desde Rosario / Santa Fe / Paraná</div>
             <div class="alerta">⚠ En caso de pernoctar, hacerlo en rotonda de Nuevo Torino</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1vVcFa51S5v-HkETpUIhQxq8DvO8h9l4" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1vVcFa51S5v-HkETpUIhQxq8DvO8h9l4" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cliente">
             <span class="etiqueta">Carga Cliente</span>
             <div class="titulo-ruta">MC CAIN<br>Rutas desde Balcarce a Buenos Aires</div>
-            <div class="detalle-ruta">Destinos incluidos: <b>Transportes EDAR</b> | <b>Bajo Cero (Ituzaingó)</b> | <b>AxionLog Malvinas</b> | <b>AxionLog Garín</b> | <b>Latina Cold Foods (Loma Hermosa)</b> | <b>Logística Marplatense</b></div>
+            <div class="detalle-ruta">Destinos incluidos: <b>Transportes EDAR</b> | <b>Bajo Cero (Ituzaingó)</b> | <b>AxionLog Malvinas</b> | <b>AxionLog Garín</b> | <b>Latina</b> | <b>Cold Foods (Loma Hermosa)</b> | <b>Logística Marplatense</b></div>
             <div class="alerta">⚠ <b>Si vas a AxionLog Malvinas con Cliente:</b> Pasar antes por Bromatología Malvinas</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=1WLH_8Hv5tzRygGww1e_hmGJ3KmyxRzw" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=1WLH_8Hv5tzRygGww1e_hmGJ3KmyxRzw" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cliente">
@@ -295,7 +305,7 @@
             <div class="titulo-ruta">SERVISTAR BAHÍA BLANCA<br>Rutas desde Bahía Blanca a MDP / Balcarce</div>
             <div class="detalle-ruta">Destinos incluidos: <b>McCain Balcarce</b> | <b>Mar del Plata</b></div>
             <div class="alerta">⚠ <b>Recordar probar el equipo de frío</b></div>
-            <a href="https://www.google.com/maps/d/viewer?mid=12m8jr5Dwox3ARNuC7QUoLrp7g7PgiM4" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=12m8jr5Dwox3ARNuC7QUoLrp7g7PgiM4" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div class="tarjeta-ruta cliente">
@@ -303,7 +313,7 @@
             <div class="titulo-ruta">FAMABA<br>Rutas desde Rosario a González Catán</div>
             <div class="detalle-ruta">RN9 -> Paseo del Bajo -> Au. 25 de Mayo -> Au. Dellepiane -> Au. Ricchieri -> RN205 -> Au. Pte. Perón -> RN3</div>
             <div class="alerta">⚠ NO HAY PARADAS AUTORIZADAS ⚠</div>
-            <a href="https://www.google.com/maps/d/viewer?mid=11Sny7TEUF95GvyreIHm5M4NkNd70vwY" target="_blank" rel="noopener noreferrer" class="btn-mapa">🗺 TOCA PARA VISUALIZAR RUTA EN MAPS</a>
+            <a href="https://www.google.com/maps/d/viewer?mid=11Sny7TEUF95GvyreIHm5M4NkNd70vwY" target="_blank" rel="noopener noreferrer" class="btn-mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>TOCA PARA VISUALIZAR RUTA EN MAPS</span></a>
         </div>
 
         <div id="sin-resultados">No hay rutas para ese filtro o búsqueda.</div>
